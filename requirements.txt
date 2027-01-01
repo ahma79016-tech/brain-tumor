@@ -1,0 +1,6 @@
+streamlit>=1.38,<2
+numpy==1.26.4
+pillow>=10,<12
+protobuf>=4.25,<5
+tensorflow>=2.16.1,<2.18
+keras>=3.0,<3.7
